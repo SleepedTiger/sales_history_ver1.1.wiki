@@ -2,4 +2,16 @@
 ↓
 git pull origin masterで最新のマスターをプルする
 ↓
-プルしたら作業中のブランチを
+プルしたら作業中のブランチに移動する
+↓
+git rebaseを打ち込む
+↓
+rebase出来ないためgit statusを確認
+↓
+コンフリクトが起きているファイルがあるためそのファイルを修正する
+↓
+修正したら git add . して git rebase --continue する
+↓
+rebaseが完了するのでgit statusで確認
+↓
+確認できたら　git push -f origin ブランチ名 でpushする
