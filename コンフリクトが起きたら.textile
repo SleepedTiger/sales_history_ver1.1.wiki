@@ -4,7 +4,7 @@ git pull origin masterで最新のマスターをプルする
 ↓
 プルしたら作業中のブランチに移動する
 ↓
-git rebaseを打ち込む
+git rebase masterを打ち込む
 ↓
 rebase出来ないためgit statusを確認
 ↓
